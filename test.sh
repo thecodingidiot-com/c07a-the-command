@@ -2,7 +2,7 @@
 # c07a — The Command / test.sh
 #
 # Bash-comparison suite: each case is piped, as one script, to both
-# ./c07shell and to bash; stdout, stderr, and exit status are diffed.
+# ./c07shell and to bash; stdout and exit status are diffed.
 # Bash is the oracle. Scoped to what this part actually builds: single
 # external commands, and the three in-process builtins (cd/pwd/exit).
 #
@@ -14,7 +14,7 @@ pass_count=0
 fail_count=0
 
 run_case() {
-    # $3 = "status_only" skips stdout/stderr comparison -- for messages
+    # $3 = "status_only" skips the stdout comparison -- for messages
     # that are legitimately implementation-specific wording (every real
     # shell phrases "command not found" differently).
     local label="$1"
