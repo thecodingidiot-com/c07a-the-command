@@ -72,7 +72,7 @@ make re
 ## What the tester checks
 
 Bash-comparison: every case is piped, as one script, to both
-`./c07shell` and to real `bash`, then stdout/stderr/exit status are
+`./c07shell` and to real `bash`, then stdout and exit status are
 diffed. Bash is the oracle throughout the whole c07 arc, not just this
 part.
 
